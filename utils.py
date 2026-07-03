@@ -1,0 +1,22 @@
+NORTH = 1 # 0001
+EAST = 2 # 0010
+SOUTH = 4 # 0100
+WEST = 8 # 1000
+
+OPPOSITE = {
+    NORTH: SOUTH,
+    EAST: WEST,
+    SOUTH: NORTH,
+    WEST: EAST
+}
+
+DELTA = {
+    NORTH: (-1, 0),
+    EAST:  (0, 1),
+    SOUTH: (1, 0),
+    WEST: (0, -1)
+}
+
+ALL_DIRECTIONS = [NORTH, EAST, SOUTH, WEST]
+
+BOARD_SIZE = 16
